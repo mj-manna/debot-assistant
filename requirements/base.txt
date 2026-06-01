@@ -1,0 +1,2 @@
+# Tkinter is included with Python on Ubuntu (python3-tk if missing).
+# Install this project: pip install -e .

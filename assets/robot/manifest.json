@@ -1,0 +1,39 @@
+{
+  "_comment": "Future PNG sprite clips. Canvas animator is used until files exist.",
+  "idle": {
+    "pattern": "idle_%02d.png",
+    "count": 8,
+    "fps": 8,
+    "loop": true
+  },
+  "listening": {
+    "pattern": "listen_%02d.png",
+    "count": 6,
+    "fps": 10,
+    "loop": true
+  },
+  "speaking": {
+    "pattern": "speak_%02d.png",
+    "count": 12,
+    "fps": 12,
+    "loop": true
+  },
+  "happy": {
+    "pattern": "happy_%02d.png",
+    "count": 5,
+    "fps": 8,
+    "loop": false
+  },
+  "confused": {
+    "pattern": "confused_%02d.png",
+    "count": 6,
+    "fps": 8,
+    "loop": false
+  },
+  "moving": {
+    "pattern": "move_%02d.png",
+    "count": 8,
+    "fps": 12,
+    "loop": true
+  }
+}

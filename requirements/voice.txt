@@ -1,0 +1,3 @@
+-r base.txt
+edge-tts
+pygame>=2.5
